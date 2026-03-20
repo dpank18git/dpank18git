@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Deepank! 👋
 
-<!--
-**dpank18git/dpank18git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Enthusiast | Aspiring Data Analyst | Finance Specialist
 
-Here are some ideas to get you started:
+I am a data-driven professional currently bridging the gap between complex financial modeling and technical data engineering. I enjoy transforming raw data into actionable insights through visualization and statistical analysis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Technical Stack
+
+| Category | Tools & Languages |
+| :--- | :--- |
+| **Data Analysis** | Python (Pandas, NumPy), SQL, Excel (Advanced) |
+| **Visualization** | Power BI, Tableau |
+| **Finance** | Financial Modeling, Equity Research |
+| **Databases** |  PostgreSQL |
+
+---
+
+### 📈 Current Focus
+
+* 🔍 **Quantitative Finance:** Exploring the intersection of statistics, probability, and investment strategies.
+* 🤖 **Machine Learning:** Building predictive models to analyze market trends.
+* 🎓 **Professional Growth:** Currently pursuing advanced certifications to expand my "Data Stack."
+
+---
+
+### 📂 Featured Projects
+
+
+
+---
+
+
+### 📬 Connect with Me
+
+*   **Email:**    [deepank.global@gmail.com](mailto:deepank.global@gmail.com)
+*   **LinkedIn:** www.linkedin.com/in/deepank-rajput/
